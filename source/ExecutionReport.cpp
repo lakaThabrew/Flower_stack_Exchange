@@ -43,11 +43,11 @@ public:
         time_t tt = system_clock::to_time_t(now);
         tm tm{};
 
-        #if defined(_WIN32)
-                localtime_s(&tm, &tt);
-        #else
-                localtime_r(&tt, &tm);
-        #endif
+#if defined(_WIN32)
+        localtime_s(&tm, &tt);
+#else
+        localtime_r(&tt, &tm);
+#endif
 
         ostringstream oss;
         oss << put_time(&tm, "%Y%m%d-%H%M%S")
@@ -56,6 +56,23 @@ public:
     }
 
     const string &getClientOrderId() const { return clientOrderId; }
+
+    string getStatusString() const
+    {
+        switch (status)
+        {
+        case New:
+            return "New";
+        case Rejected:
+            return "Rejected";
+        case Fill:
+            return "Fill";
+        case Pfill:
+            return "Pfill";
+        default:
+            return "Unknown";
+        }
+    }
 
     static string csvHeader()
     {
@@ -69,7 +86,7 @@ public:
             << clientOrderId << ','
             << instrument << ','
             << side << ','
-            << status << ','
+            << getStatusString() << ','
             << quantity << ','
             << fixed << setprecision(2) << price << ','
             << reason << ','
@@ -94,7 +111,7 @@ public:
         cout << pad(c1, W) << pad(c2, W) << c3 << '\n';
 
         c1 = string("Side: ") + (side == New || side == Rejected || side == Fill || side == Pfill ? to_string(side) : to_string(side));
-        c2 = string("Status: ") + to_string(status);
+        c2 = string("Status: ") + getStatusString();
         c3 = string("Quantity: ") + to_string(quantity);
         cout << pad(c1, W) << pad(c2, W) << c3 << '\n';
 

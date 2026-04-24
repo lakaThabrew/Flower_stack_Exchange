@@ -1,9 +1,9 @@
-OrderID, ClientOrderID, Instrument, Side, Status, Quantity, Price , Reason, TransactionTime
-ord1   , aa1          , Rose      ,    2,      0,      100,  55.00,       , 20260423-105036.978
-ord2   , aa2          , Rose      ,    2,      0,      100,  65.00,       , 20260423-105036.983
-ord3   , aa3          , Rose      ,    1,      3,      100,  55.00,       , 20260423-105036.988
-ord1   , aa1          , Rose      ,    2,      2,      100,  55.00,       , 20260423-105036.989
-ord3   , aa3          , Rose      ,    1,      3,      100,  65.00,       , 20260423-105036.989
-ord2   , aa2          , Rose      ,    2,      2,      100,  65.00,       , 20260423-105036.989
-ord4   , aa4          , Rose      ,    2,      2,      100, 100.00,       , 20260423-105036.993
-ord3   , aa3          , Rose      ,    1,      2,      100, 100.00,       , 20260423-105036.993
+OrderID,ClientOrderID,Instrument,Side,Status,Quantity,Price,Reason,TransactionTime
+ord1,﻿aa1,Rose,2,New,100,55.00,,20260424-122309.695
+ord2,aa2,Rose,2,New,100,65.00,,20260424-122309.696
+ord3,aa3,Rose,1,Pfill,100,55.00,,20260424-122309.696
+ord1,﻿aa1,Rose,2,Fill,100,55.00,,20260424-122309.696
+ord3,aa3,Rose,1,Pfill,100,65.00,,20260424-122309.696
+ord2,aa2,Rose,2,Fill,100,65.00,,20260424-122309.696
+ord4,aa4,Rose,2,Fill,100,100.00,,20260424-122309.696
+ord3,aa3,Rose,1,Fill,100,100.00,,20260424-122309.696

@@ -1,6 +1,26 @@
-OrderID,ClientOrderID,Instrument,Side,Status,Quantity,Price,Reason,TransactionTime
-ord1,aa13,Rose,1,0,100,55.00,,20260422-141358.421
-ord2,aa14,Rose,3,1,100,65.00,Invalid side,20260422-141358.424
-ord3,aa15,Lavender,2,1,101,1.00,Invalid quantity,20260422-141358.428
-ord4,aa16,Tulip,1,1,100,-1.00,Invalid price,20260422-141358.433
-ord5,aa17,Orchid,1,1,1000,-1.00,Invalid price,20260422-141358.436
+OrderID, ClientOrderID, Instrument, Side, Status  , Quantity, Price , Reason            , TransactionTime
+ord1   , ORD001       , Rose      ,    1, New     ,      100, 100.50,                   , 20260424-122309.853
+ord2   , ORD002       , Rose      ,    2, Fill    ,      100, 100.50,                   , 20260424-122309.854
+ord1   , ORD001       , Rose      ,    1, Fill    ,      100, 100.50,                   , 20260424-122309.854
+ord3   , ORD003       , Lavender  ,    1, New     ,      200, 200.00,                   , 20260424-122309.855
+ord4   , ORD004       , Lavender  ,    2, Fill    ,      100, 200.00,                   , 20260424-122309.855
+ord3   , ORD003       , Lavender  ,    1, Pfill   ,      100, 200.00,                   , 20260424-122309.855
+ord5   , ORD005       , Lotus     ,    1, New     ,      300, 150.00,                   , 20260424-122309.855
+ord6   , ORD006       , Lotus     ,    2, Fill    ,      100, 150.00,                   , 20260424-122309.855
+ord5   , ORD005       , Lotus     ,    1, Pfill   ,      200, 150.00,                   , 20260424-122309.855
+ord7   , ORD007       , Lotus     ,    2, Fill    ,      200, 150.00,                   , 20260424-122309.855
+ord5   , ORD005       , Lotus     ,    1, Fill    ,      200, 150.00,                   , 20260424-122309.855
+ord8   , ORD008       , Tulip     ,    1, New     ,      100, 120.00,                   , 20260424-122309.855
+ord9   , ORD009       , Tulip     ,    2, Fill    ,      100, 120.00,                   , 20260424-122309.855
+ord8   , ORD008       , Tulip     ,    1, Fill    ,      100, 120.00,                   , 20260424-122309.855
+ord10  , ORD010       , Orchid    ,    1, New     ,      100, 90.00 ,                   , 20260424-122309.855
+ord11  , ORD011       , Orchid    ,    2, New     ,      100, 95.00 ,                   , 20260424-122309.855
+ord12  , ORD012       , Sunflower ,    1, Rejected,      100, 100.00, Invalid instrument, 20260424-122309.856
+ord13  , ORD013       , Rose      ,    3, Rejected,      100, 100.00, Invalid side      , 20260424-122309.856
+ord14  , ORD014       , Rose      ,    1, Rejected,      100, 0.00  , Invalid price     , 20260424-122309.856
+ord15  , ORD015       , Rose      ,    1, Rejected,      100, -10.00, Invalid price     , 20260424-122309.856
+ord16  , ORD016       , Rose      ,    1, Rejected,       55, 100.00, Invalid quantity  , 20260424-122309.856
+ord17  , ORD017       , Rose      ,    1, Rejected,        5, 100.00, Invalid quantity  , 20260424-122309.856
+ord18  , ORD018       , Rose      ,    1, Rejected,     1500, 100.00, Invalid quantity  , 20260424-122309.856
+ord19  , ORD019       , Rose      ,    1, Rejected,      100, 0.00  , Missing field     , 20260424-122309.856
+ord20  , ORD020       ,           ,    1, Rejected,      100, 100.00, Missing field     , 20260424-122309.856
